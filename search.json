@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "lib-1930-1939-article",
     "section": "",
-    "text": "Craig, C. C. (1936). On the frequency function of xy. The Annals of\nMathematical Statistics, 7(1), 1–15. https://doi.org/10.1214/aoms/1177732541\n\n\nJohnson, P. O., & Neyman, J. (1936). Tests of certain linear\nhypotheses and their application to some educational problems.\nStatistical Research Memoirs, 1, 57–93.\n\n\nUhlenbeck, G. E., & Ornstein, L. S. (1930). On the theory of the\nbrownian motion. Physical Review, 36(5), 823–841. https://doi.org/10.1103/physrev.36.823\n\n\nWright, S. (1934). The method of path coefficients. The Annals of\nMathematical Statistics, 5(3), 161–215. https://doi.org/10.1214/aoms/1177732676",
+    "text": "Craig, C. C. (1936). On the frequency function of xy. The Annals of\nMathematical Statistics, 7(1), 1–15. https://doi.org/10.1214/aoms/1177732541\n\n\nDoob, J. L. (1935). The limiting distributions of certain statistics.\nThe Annals of Mathematical Statistics, 6(3), 160–169.\nhttps://doi.org/10.1214/aoms/1177732594\n\n\nJohnson, P. O., & Neyman, J. (1936). Tests of certain linear\nhypotheses and their application to some educational problems.\nStatistical Research Memoirs, 1, 57–93.\n\n\nNeyman, J. (1937). Outline of a theory of statistical estimation based\non the classical theory of probability. Philosophical Transactions\nof the Royal Society of London. Series A, Mathematical and Physical\nSciences, 236(767), 333–380. https://doi.org/10.1098/rsta.1937.0005\n\n\nTolman, E. C. (1938). The determiners of behavior at a choice point.\nPsychological Review, 45(1), 1–41. https://doi.org/10.1037/h0062733\n\n\nUhlenbeck, G. E., & Ornstein, L. S. (1930). On the theory of the\nbrownian motion. Physical Review, 36(5), 823–841. https://doi.org/10.1103/physrev.36.823\n\n\nWald, A. (1939). Contributions to the theory of statistical estimation\nand testing hypotheses. The Annals of Mathematical Statistics,\n10(4), 299–326. https://doi.org/10.1214/aoms/1177732144\n\n\nWright, S. (1934). The method of path coefficients. The Annals of\nMathematical Statistics, 5(3), 161–215. https://doi.org/10.1214/aoms/1177732676",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>References</span>"
     ]
@@ -14,7 +14,7 @@
     "href": ".setup/quarto/tags/tags.html",
     "title": "Library Tags",
     "section": "",
-    "text": "key\nannotation\nkeywords\n\n\n\n\nCraig-1936\nmediation\nNA\n\n\nJohnson-Neyman-1936\nNA\nNA\n\n\nUhlenbeck-Ornstein-1930\nNA\nNA\n\n\nWright-1934\nNA\nNA",
+    "text": "key\nannotation\nkeywords\n\n\n\n\nCraig-1936\nmediation\nNA\n\n\nDoob-1935\nNA\nNA\n\n\nJohnson-Neyman-1936\nNA\nNA\n\n\nNeyman-1937\nneyman\nNA\n\n\nTolman-1938\nNA\nNA\n\n\nUhlenbeck-Ornstein-1930\nNA\nNA\n\n\nWald-1939\nwald\nNA\n\n\nWright-1934\nNA\nNA",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Library Tags</span>"
     ]
